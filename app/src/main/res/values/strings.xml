@@ -1,10 +1,6 @@
 <resources>
-    <string-array name="products">
-        <item>Téléphone</item>
-        <item>Casque Bluetooth</item>
-        <item>Montre connectée</item>
-        <item>Chargeur USB</item>
-        <item>Accessoires</item>
-        <item>Cosmétiques</item>
-    </string-array>
+    <string name="app_name">MiniShopManager</string>
+    <string name="btn_minus">-</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_delete">Supprimer</string>
 </resources>

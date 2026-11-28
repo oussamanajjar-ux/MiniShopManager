@@ -1,0 +1,12 @@
+{
+  "produits": [
+    {"nom": "Clavier mécanique", "prix": 45, "categorie": "Informatique", "description": "Clavier RGB switches rouges"},
+    {"nom": "Souris gaming", "prix": 25, "categorie": "Informatique", "description": "Souris 6 boutons 3200 DPI"},
+    {"nom": "Écran 24 pouces", "prix": 350, "categorie": "Informatique", "description": "Full HD, 75 Hz, HDMI"},
+    {"nom": "Casque audio", "prix": 80, "categorie": "Audio", "description": "Casque Bluetooth avec micro"},
+    {"nom": "Enceinte portable", "prix": 60, "categorie": "Audio", "description": "Étanche, 12h d'autonomie"},
+    {"nom": "Écouteurs sans fil", "prix": 55, "categorie": "Audio", "description": "Réduction de bruit active"},
+    {"nom": "Chargeur rapide", "prix": 20, "categorie": "Accessoires", "description": "USB-C 30W"},
+    {"nom": "Coque téléphone", "prix": 12, "categorie": "Accessoires", "description": "Silicone anti-choc"}
+  ]
+}
